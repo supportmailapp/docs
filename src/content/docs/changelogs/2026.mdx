@@ -15,7 +15,7 @@ import SlashCommand from "../../../components/SlashCommand.astro";
 
 ### Removed: Testimonial page
 
-The **Testimonial** page is no longer in the dashboard, and the homepage no longer shows testimonials. Testimonials will return later in a different form. See [Testimonials](/managing-support/testimonials).
+The **Testimonial** page is no longer in the dashboard, and the homepage no longer shows testimonials. Testimonials will return later in a different form. See [Testimonials](/configuration/testimonials).
 
 ## 21.11.2026
 
@@ -51,7 +51,8 @@ Contacting support by DM is now smoother. See [Contacting Support](/getting-supp
 - When you pick a server (or use a panel or command), the bot checks whether you can open a ticket there and tells you what is in the way.
 - "Message Sent" is now **Ticket opened**, and shows the server, category and ticket ID.
 - The close message is now **Ticket closed** and ends with "Writing again opens a new ticket."
-- <SlashCommand name="reopen" /> now always tells the user that their ticket was reopened.
+- <SlashCommand name="reopen" /> now always tells the user that their ticket was
+  reopened.
 - Accepting or denying a close request no longer requires logging in.
 - Several messages sent in quick succession are now all processed, in order.
 
@@ -104,7 +105,8 @@ Discord is starting to hide channels a bot isn't allowed to view. SupportMail no
 - The dashboard shows such channels as **Unknown or hidden channel** instead of a raw ID.
 - Saving Report Settings warns you if the bot is missing permissions in the alert channel.
 - Sending a panel tells you if the bot can't view the channel or is missing permissions.
-- <SlashCommand name="debug" /> keeps a hidden channel's configuration and tells you to grant **View Channel**, instead of deleting it.
+- <SlashCommand name="debug" /> keeps a hidden channel's configuration and tells
+  you to grant **View Channel**, instead of deleting it.
 
 See [Common Issues](/troubleshooting/common-issues#hidden-channels-and-missing-permissions).
 
@@ -136,7 +138,7 @@ See [Setup Wizard](/configuration/setup-wizard) for details.
 
 ### Changed: Testimonials temporarily disabled
 
-Submitting testimonials is paused for now. See [Testimonials](/managing-support/testimonials).
+Submitting testimonials is paused for now. See [Testimonials](/configuration/testimonials).
 
 ## 09.10.2026
 
@@ -186,13 +188,17 @@ None of this changes what you can do on the dashboard - it changes how reliably 
 
 ### New: Report attachments
 
-<SlashCommand name="report user" /> and <SlashCommand name="report message" /> take an optional `attachment`, and reports from the right-click menu carry the reported message's attachments. Images and videos show up in a media gallery right in the report. See [Managing Reports](/managing-support/managing-reports).
+<SlashCommand name="report user" /> and <SlashCommand name="report message" />
+take an optional `attachment`, and reports from the right-click menu carry the
+reported message's attachments. Images and videos show up in a media gallery
+right in the report. See [Managing Reports](/managing-support/managing-reports).
 
 ## 07.08.2026
 
 ### Changed: `/ping`
 
-<SlashCommand name="ping" /> now shows the server and cluster count across the whole bot, and links to the [status page](https://status.supportmail.dev/).
+<SlashCommand name="ping" /> now shows the server and cluster count across the
+whole bot, and links to the [status page](https://status.supportmail.dev/).
 
 ## 28.07.2026
 
@@ -248,7 +254,7 @@ Anyone with dashboard access can now submit a testimonial for their server direc
 - Only the person who submitted it can edit or revoke it; everyone else sees a read-only view naming the submitter.
 - Once approved, changes require contacting support.
 
-See [Testimonials](/managing-support/testimonials) for details.
+See [Testimonials](/configuration/testimonials) for details.
 
 ## 04.07.2026
 
