@@ -11,6 +11,23 @@ import ImageWrapper from "../../../components/ImageWrapper.astro";
 import LinkButton from "../../../components/LinkButton.astro";
 import SlashCommand from "../../../components/SlashCommand.astro";
 
+## 25.12.2026
+
+### Changed: Ticket feedback is now text
+
+Feedback in your feedback channel is now posted as text instead of an image. You can copy, search and translate the answers, and read them comfortably on your phone. Each question can be expanded and collapsed.
+
+Answers that are too long for the message have a **Read in full** button. It shows the complete answer only to the person who clicked. See [Feedback](/managing-support/feedback).
+
+On the ticket page in the dashboard, long answers now wrap and keep their line breaks.
+
+### Fixed: Forms and feedback
+
+- Dropdown answers in tickets and feedback now show the option's name instead of its internal value.
+- Submitting a form no longer fails when the server changed its questions while the form was open. The answers to the remaining questions are kept.
+- Clicking a rating twice quickly no longer posts the feedback twice.
+- `/debug` now finds feedback channels of every type.
+
 ## 22.12.2026
 
 **SupportMail now speaks six more languages**
